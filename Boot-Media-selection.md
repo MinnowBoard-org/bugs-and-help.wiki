@@ -1,0 +1,1 @@
+Need to make abundantly clear this is concerned with the pre-installed UEFI firmware. That this is the default factory installed FW, but it can be both customized, and the menus altered or removed altogether, or replaced with another boot firmware. 
