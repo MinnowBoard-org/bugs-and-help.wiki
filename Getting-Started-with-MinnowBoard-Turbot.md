@@ -1,0 +1,1 @@
+Under what conditions will the graphical screen be shown in step 4?
