@@ -1,1 +1,0 @@
-These Wiki pages are intended as the comment forums for the MinnowBoard.org website.
