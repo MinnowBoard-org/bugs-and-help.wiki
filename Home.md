@@ -1,6 +1,6 @@
 Welcome to the bugs-and-help wiki!
 
-The main web site is http://www.minnowbaord.org
+The main web site is[http://www.minnowbaord.org](http://www.minnowbaord.org)
 
 That is where you will find all you need to know about the MinnowBoard organisation and the various MinnowBoards that spawned from our designs.
 
@@ -10,4 +10,4 @@ And we also appreciate that the best time to capture a moment of inspiration as 
 
 And because we can not anticipate all the possible forms of feedback that might be forthcoming, a free flowing, unconstrained ( but see our Best Practice: Contributions page for some common sense behaviour guidelines ) community accessible, editable and created Wiki is just the ticket.
 
-the feedback button takes you to a section page in the Wiki - ready to take edits for that page. Please feel free to add you comment, feedback, praise or complaint. And even better, the constructive version so that other readers who are still stuck can get their breakthrough from your contribution. 
+The feedback button takes you to a section page in the Wiki - ready to take edits for that page. Please feel free to add you comment, feedback, praise or complaint. And even better, the constructive expositions of your insight so that other readers who are still stuck can get their breakthrough from your contribution. 
