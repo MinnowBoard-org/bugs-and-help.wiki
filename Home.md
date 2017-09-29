@@ -1,6 +1,6 @@
 Welcome to the bugs-and-help wiki!
 
-The main web site is[http://www.minnowbaord.org](http://www.minnowbaord.org)
+The main web site is [http://www.minnowbaord.org](http://www.minnowbaord.org)
 
 That is where you will find all you need to know about the MinnowBoard organisation and the various MinnowBoards that spawned from our designs.
 
